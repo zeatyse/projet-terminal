@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  padding: 10px;
+}
+
+.en-tete {
+  text-align: center;
+  padding: 30px;
+  background-color: #ffa500;
+  color: black;
+  border-radius: 10px 10px 0 0;
+}
+
+.en-tete h1 {
+  font-size: 3em;
+  letter-spacing: 1px;
+}
+
+.en-tete h2 {
+  font-size: 1.8em;
+  margin-top: 10px;
+  color: #333;
+}
+
+.barre-navigation {
+  overflow: hidden;
+  background-color: #24225c;
+  border-radius: 0 0 10px 10px;
+}
+
+.barre-navigation a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.barre-navigation a:hover {
+  background-color: #ffa500;
+  color: black;
+}
+
+.conteneur {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.statut_velo {
+  text-align: center;
+  padding: 20px;
+  background: #eef7ff;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.statut_velo h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333;
+}
+
+.statut_velo .disponible {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.statut_velo .total {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.resumé-projet {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.resumé-projet h3 {
+  color: #007acc;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.resumé-projet p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.resumé-projet ul {
+  margin-top: 10px;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.resumé-projet ul li {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.conteneur-fonctionnalités {
+  padding: 20px;
+  background: #eef7ff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.conteneur-fonctionnalités h3 {
+  color: #007acc;
+  font-size: 1.4em;
+}
+
+.conteneur-fonctionnalités ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.conteneur-fonctionnalités ul li {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.conteneur-cta {
+  text-align: center;
+  padding: 20px;
+  background: #007acc;
+  color: white;
+  border-radius: 10px;
+}
+
+.conteneur-cta p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.conteneur-cta .bouton {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #fff;
+  color: #007acc;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.conteneur-cta .bouton:hover {
+  background-color: #005fa3;
+  color: white;
+}
+
+.pied-de-page {
+  text-align: center;
+  padding: 20px;
+  background: #00076f;
+  color: white;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 800px) {
+  .colonne-gauche, .colonne-droite {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .barre-navigation a {
+    float: none;
+    width: 100%;
+  }
+}
+
+.barre-navigation a.actif {
+  background-color: #ffa500;
+  color: black;
+}
+
+.conteneur {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resumé-projet {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  text-align: justify;
+}
+
+.resumé-projet h3, .conteneur-fonctionnalités h3 {
+  color: #007acc;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.resumé-projet p, .conteneur-fonctionnalités p {
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+.conteneur-fonctionnalités {
+  padding: 20px;
+  background: #eef7ff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.conteneur-fonctionnalités ul {
+  margin-top: 10px;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.conteneur-fonctionnalités ul li {
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+.pied-de-page {
+  text-align: center;
+  background: #007acc;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.video-module {
+  display: block;
+  width: 100%; 
+  max-width: 800px; 
+  height: auto; 
+  margin: 20px auto;
+  border-radius: 10px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+ 
+.video-wrapper {
+  width: 100%; 
+  max-width: 800px; 
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+}
+
+video {
+  width: 100%; 
+  height: auto; 
+  max-height: 450px; 
+  border-radius: 10px; 
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); 
+}
+.image-container {
+  width: 95%; 
+  max-width: 630px; 
+  max-height: 450px; 
+  margin: 20px auto; 
+  border: 2px solid #ddd; 
+  border-radius: 10px; 
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); 
+  overflow: hidden; 
+}
+
+.image-schema {
+  width: 100%; 
+  height: auto; 
+  object-fit: contain;
+}
+.btn-fixe {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background-color: #3366cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none; /* important pour un lien */
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.btn-fixe:hover {
+    transform: scale(1.05);
+}
+
